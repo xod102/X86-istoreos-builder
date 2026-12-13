@@ -76,7 +76,7 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-poweroff luci-i18n-poweroff-zh-cn"
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-smartnetpilot luci-i18n-smartnetpilot-zh-cn"
 
 # Substore 订阅管理 (substore)
-#CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-app-substore luci-i18n-substore-zh-cn"
 
 # Wireguard VPN控制面板 (wireguard)
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-proto-wireguard qrencode"
